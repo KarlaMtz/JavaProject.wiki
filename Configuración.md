@@ -1,1 +1,2 @@
 # Configuración
+Para la exportación del proyecto al ambiente de desarrollo es necesario checar que la libreria de java este correctamente direccionado. Para configurarlo hacemos clic derecho en el proyecto y damos clic en Properties>Java Build Path dando clic en la pestaña "Libraries".
